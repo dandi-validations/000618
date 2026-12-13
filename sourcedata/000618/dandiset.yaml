@@ -1,0 +1,156 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about:
+- name: extracellular electrophysiology
+  schemaKey: GenericType
+- name: spike sorting
+  schemaKey: GenericType
+- name: action potential
+  schemaKey: GenericType
+- name: ground-truth dataset
+  schemaKey: GenericType
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Magland, Jeremy; Jun, James J; Lovero, Elizabeth; Morley, Alexander J; Hurwitz,
+  Cole Lincoln; Buccino, Alessio Paolo; Garcia, Samuel; Barnett, Alex H; English,
+  Daniel (2026) SpikeForest ground truth datasets (Version draft) [Data set]. DANDI
+  Archive. https://dandiarchive.org/dandiset/000618/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/00sekdz59
+    name: Flatiron Institute
+    schemaKey: Affiliation
+  email: jmagland@flatironinstitute.org
+  identifier: 0000-0002-5286-4375
+  includeInCitation: true
+  name: Magland, Jeremy
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00sekdz59
+    name: Flatiron Institute
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Jun, James J
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00sekdz59
+    name: Flatiron Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-2642-603X
+  includeInCitation: true
+  name: Lovero, Elizabeth
+  roleName: []
+  schemaKey: Person
+- affiliation: []
+  identifier: 0000-0002-4997-4063
+  includeInCitation: true
+  name: Morley, Alexander J
+  roleName: []
+  schemaKey: Person
+- affiliation: []
+  identifier: 0000-0002-2023-1653
+  includeInCitation: true
+  name: Hurwitz, Cole Lincoln
+  roleName: []
+  schemaKey: Person
+- affiliation: []
+  identifier: 0000-0003-3661-527X
+  includeInCitation: true
+  name: Buccino, Alessio Paolo
+  roleName: []
+  schemaKey: Person
+- affiliation: []
+  identifier: 0000-0001-6389-9779
+  includeInCitation: true
+  name: Garcia, Samuel
+  roleName: []
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00sekdz59
+    name: Flatiron Institute
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Barnett, Alex H
+  roleName: []
+  schemaKey: Person
+- affiliation: []
+  includeInCitation: true
+  name: English, Daniel
+  roleName: []
+  schemaKey: Person
+- identifier: https://ror.org/01cmst727
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2023-08-04T13:32:03.181333+00:00'
+description: 'The SpikeForest project contains a collection of electrophysiological
+  recordings together with ground truth spiking information for the purpose of benchmarking
+  the performance of spike sorting algorithms. In this dandiset we provide a subset
+  of these recordings together with ground truth.
+
+
+  This dataset was prepared using the following script: https://github.com/flatironinstitute/spikeforest/blob/main/devel/dandiset/prepare_dandiset.py
+
+
+  For more information, see https://elifesciences.org/articles/55167'
+ethicsApproval: []
+id: DANDI:000618/draft
+identifier: DANDI:000618
+keywords:
+- electrophysiology
+- spike-sorting
+- ground-truth
+- benchmark
+- SpikeForest
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000618/versions/draft/assets/
+name: SpikeForest ground truth datasets
+protocol: []
+relatedResource:
+- identifier: paired-kampff
+  name: 'Recording from the same neuron with high-density CMOS probes and patch-clamp:
+    a ground-truth dataset and an experiment in collaboration'
+  relation: dcite:HasPart
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.1101/370080v1
+- identifier: paired-boyden
+  name: Automated in vivo patch-clamp evaluation of extracellular multielectrode array
+    spike recording capability
+  relation: dcite:HasPart
+  schemaKey: Resource
+  url: https://journals.physiology.org/doi/full/10.1152/jn.00650.2017
+- name: SpikeForest data descriptor (eLife)
+  relation: dcite:IsDescribedBy
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://elifesciences.org/articles/55167
+- name: prepare_dandiset.py (SpikeForest conversion script)
+  relation: dcite:IsSupplementTo
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/flatironinstitute/spikeforest/blob/main/devel/dandiset/prepare_dandiset.py
+- identifier: doi:10.7554/elife.55167
+  name: SpikeForest, reproducible web-facing ground-truth validation of automated
+    neural spike sorters
+  relation: dcite:IsDescribedBy
+  repository: eLife
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.7554/elife.55167
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000618/draft
+version: draft
+wasGeneratedBy: []
