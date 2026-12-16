@@ -1,0 +1,158 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:43:05,775 [    INFO] Validating 125 files
+2026-12-16 02:43:17,894 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:18,087 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:18,399 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:18,483 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:18,507 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:19,033 [    INFO] [1/125] test2.nwb: 5 issues
+2026-12-16 02:43:19,033 [    INFO] [2/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-235131_ecephys.nwb: 4 issues
+2026-12-16 02:43:19,035 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:19,197 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:19,206 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:19,454 [    INFO] [3/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:19,495 [    INFO] [4/125] sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-163508_ecephys.nwb: 4 issues
+2026-12-16 02:43:19,624 [    INFO] [5/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-161455_ecephys.nwb: 4 issues
+2026-12-16 02:43:19,897 [    INFO] [6/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-141906_ecephys.nwb: 4 issues
+2026-12-16 02:43:20,109 [    INFO] [7/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-145422_ecephys.nwb: 4 issues
+2026-12-16 02:43:20,160 [    INFO] [8/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-152315-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:21,933 [    INFO] [9/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell3_ecephys.nwb: 4 issues
+2026-12-16 02:43:22,079 [    INFO] [10/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-150831-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:22,735 [    INFO] [11/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-195433_ecephys.nwb: 4 issues
+2026-12-16 02:43:22,784 [    INFO] [12/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_desc-ms5-units_ecephys.nwb: 3 issues
+2026-12-16 02:43:23,006 [    INFO] [13/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-145205_ecephys.nwb: 4 issues
+2026-12-16 02:43:23,129 [    INFO] [14/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-142052-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:23,474 [    INFO] [15/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-160026_ecephys.nwb: 4 issues
+2026-12-16 02:43:23,517 [    INFO] [16/125] sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-160710-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:25,158 [    INFO] [17/125] sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell1_ecephys.nwb: 4 issues
+2026-12-16 02:43:25,549 [    INFO] [18/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-201701_ecephys.nwb: 4 issues
+2026-12-16 02:43:25,748 [    INFO] [19/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-230220_ecephys.nwb: 4 issues
+2026-12-16 02:43:26,441 [    INFO] [20/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell2_ecephys.nwb: 4 issues
+2026-12-16 02:43:26,491 [    INFO] [21/125] sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-155432_ecephys.nwb: 4 issues
+2026-12-16 02:43:26,512 [    INFO] [22/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-153915_ecephys.nwb: 4 issues
+2026-12-16 02:43:26,891 [    INFO] [23/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-191955_ecephys.nwb: 4 issues
+2026-12-16 02:43:27,087 [    INFO] [24/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-213423_ecephys.nwb: 4 issues
+2026-12-16 02:43:28,906 [    INFO] [25/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-214225_ecephys.nwb: 4 issues
+2026-12-16 02:43:29,121 [    INFO] [26/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-204935_ecephys.nwb: 4 issues
+2026-12-16 02:43:29,231 [    INFO] [27/125] sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell3_ecephys.nwb: 4 issues
+2026-12-16 02:43:29,607 [    INFO] [28/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-205038_ecephys.nwb: 4 issues
+2026-12-16 02:43:29,859 [    INFO] [29/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-163645_ecephys.nwb: 4 issues
+2026-12-16 02:43:30,362 [    INFO] [30/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_ecephys.nwb: 4 issues
+2026-12-16 02:43:30,754 [    INFO] [31/125] sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-171427_ecephys.nwb: 4 issues
+2026-12-16 02:43:30,847 [    INFO] [32/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:32,572 [    INFO] [33/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:33,002 [    INFO] [34/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:33,036 [    INFO] [35/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:33,254 [    INFO] [36/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:33,538 [    INFO] [37/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:33,861 [    INFO] [38/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:34,298 [    INFO] [39/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:34,319 [    INFO] [40/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:36,085 [    INFO] [41/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:36,905 [    INFO] [42/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:36,907 [    INFO] [43/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:37,144 [    INFO] [44/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:37,224 [    INFO] [45/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:37,401 [    INFO] [46/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:37,876 [    INFO] [47/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:37,948 [    INFO] [48/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:39,755 [    INFO] [49/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:40,559 [    INFO] [50/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:40,697 [    INFO] [51/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:40,780 [    INFO] [52/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:40,815 [    INFO] [53/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:41,110 [    INFO] [54/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:41,495 [    INFO] [55/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:41,628 [    INFO] [56/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:43,402 [    INFO] [57/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:44,200 [    INFO] [58/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:44,368 [    INFO] [59/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:44,445 [    INFO] [60/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:44,565 [    INFO] [61/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:44,807 [    INFO] [62/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:45,074 [    INFO] [63/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:45,087 [    INFO] [64/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:47,178 [    INFO] [65/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:47,655 [    INFO] [66/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,038 [    INFO] [67/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,191 [    INFO] [68/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,223 [    INFO] [69/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-22_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,733 [    INFO] [70/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,798 [    INFO] [71/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:48,803 [    INFO] [72/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:50,842 [    INFO] [73/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-32_ecephys.nwb: 4 issues
+2026-12-16 02:43:51,353 [    INFO] [74/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:51,629 [    INFO] [75/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:51,781 [    INFO] [76/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:52,376 [    INFO] [77/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:52,639 [    INFO] [78/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:52,901 [    INFO] [79/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:53,017 [    INFO] [80/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:54,557 [    INFO] [81/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:55,164 [    INFO] [82/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:55,433 [    INFO] [83/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:55,625 [    INFO] [84/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:55,923 [    INFO] [85/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-21_ecephys.nwb: 4 issues
+2026-12-16 02:43:56,214 [    INFO] [86/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:56,719 [    INFO] [87/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:56,781 [    INFO] [88/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-1200s-11_ecephys.nwb: 4 issues
+2026-12-16 02:43:58,237 [    INFO] [89/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-12_ecephys.nwb: 4 issues
+2026-12-16 02:43:58,620 [    INFO] [90/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-8_ecephys.nwb: 4 issues
+2026-12-16 02:43:58,962 [    INFO] [91/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-31_ecephys.nwb: 4 issues
+2026-12-16 02:43:59,073 [    INFO] [92/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-1103-1-1_ecephys.nwb: 4 issues
+2026-12-16 02:43:59,362 [    INFO] [93/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:00,207 [    INFO] [94/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:01,208 [    INFO] [95/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:03,019 [    INFO] [96/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:03,958 [    INFO] [97/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-10-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:04,073 [    INFO] [98/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:05,072 [    INFO] [99/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-21_ecephys.nwb: 4 issues
+2026-12-16 02:44:08,245 [    INFO] [100/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-7_ecephys.nwb: 4 issues
+2026-12-16 02:44:08,472 [    INFO] [101/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:08,783 [    INFO] [102/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:08,906 [    INFO] [103/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:08,992 [    INFO] [104/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-17-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:09,152 [    INFO] [105/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-18-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:09,232 [    INFO] [106/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:09,245 [    INFO] [107/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-3_ecephys.nwb: 4 issues
+2026-12-16 02:44:11,449 [    INFO] [108/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-2_ecephys.nwb: 4 issues
+2026-12-16 02:44:11,451 [    INFO] [109/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:12,016 [    INFO] [110/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-8-1_ecephys.nwb: 4 issues
+2026-12-16 02:44:12,311 [    INFO] [111/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c24_ecephys.nwb: 3 issues
+2026-12-16 02:44:13,081 [    INFO] [112/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c46_ecephys.nwb: 3 issues
+2026-12-16 02:44:13,116 [    INFO] [113/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c28_ecephys.nwb: 3 issues
+2026-12-16 02:44:13,237 [    INFO] [114/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0A_ecephys.nwb: 3 issues
+2026-12-16 02:44:13,296 [    INFO] [115/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c21_ecephys.nwb: 3 issues
+2026-12-16 02:44:14,807 [    INFO] [116/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c14_ecephys.nwb: 3 issues
+2026-12-16 02:44:15,065 [    INFO] [117/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c19_ecephys.nwb: 3 issues
+2026-12-16 02:44:15,128 [    INFO] [118/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c42_ecephys.nwb: 3 issues
+2026-12-16 02:44:15,342 [    INFO] [119/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c26_ecephys.nwb: 3 issues
+2026-12-16 02:44:16,552 [    INFO] [120/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c16_ecephys.nwb: 3 issues
+2026-12-16 02:44:16,569 [    INFO] [121/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0B_ecephys.nwb: 3 issues
+2026-12-16 02:44:16,629 [    INFO] [122/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2014-11-25-Pair-3-0_ecephys.nwb: 3 issues
+2026-12-16 02:44:16,753 [    INFO] [123/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c44_ecephys.nwb: 3 issues
+2026-12-16 02:44:17,642 [    INFO] [124/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c27_ecephys.nwb: 3 issues
+2026-12-16 02:44:18,006 [    INFO] [125/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c45_ecephys.nwb: 3 issues
+2026-12-16 02:44:19,100 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 610
+By severity:
+  ERROR: 127
+  WARNING: 358
+  INFO: 125
+By validator:
+  nwbinspector: 483
+  dandi: 127
+By standard:
+  N/A: 483
+  DANDI-LAYOUT: 127
+2026-12-16 02:44:19,101 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.43.03Z-4134.log
+2026-12-16 02:44:19,872 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.44.19Z-32425.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
