@@ -1,0 +1,361 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-23T14:15:03+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-23T14:15:03+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000618 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000618 --output ./derivatives bash './code/run.sh' '.' '000618' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000618/draft/dandiset.yaml?versionId=BjEia80pe36nRMtCqSnrnA4sH2cGMFPe'"...
+2026-12-23T14:15:03+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000618 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-10-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-17-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-18-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-8-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-163508_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-204935_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-235131_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-213423_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-171427_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-195433_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-201701_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-191955_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-205038_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-155432_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-160710-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-230220_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-142052-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-145422_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-214225_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-150831-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-152315-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-141906_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-160026_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-145205_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-153915_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-163645_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2014-11-25-Pair-3-0_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0A_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0B_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-161455_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c24_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c28_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c27_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c42_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c26_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c44_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c46_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c45_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-1103-1-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-1200s-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-32_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_desc-ms5-units_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000618/test2.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 125)
+Registered 125 of 125 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000618 (--missing-file-content=stream, -J 8) ===
+2026-12-23 14:15:10,058 [    INFO] Validating 125 files
+2026-12-23 14:15:18,523 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:18,573 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:18,670 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:18,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:19,063 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:19,134 [    INFO] [1/125] test2.nwb: 5 issues
+2026-12-23 14:15:19,139 [    INFO] [2/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-141906_ecephys.nwb: 4 issues
+2026-12-23 14:15:19,157 [    INFO] [3/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell3_ecephys.nwb: 4 issues
+2026-12-23 14:15:19,285 [    INFO] [4/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-163645_ecephys.nwb: 4 issues
+2026-12-23 14:15:19,295 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:19,357 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:19,561 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:15:19,643 [    INFO] [5/125] sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-163508_ecephys.nwb: 4 issues
+2026-12-23 14:15:19,728 [    INFO] [6/125] sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-155432_ecephys.nwb: 4 issues
+2026-12-23 14:15:19,807 [    INFO] [7/125] sub-paired-english/sub-paired-english_ses-paired-english-m14-190326-160710-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:20,020 [    INFO] [8/125] sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell3_ecephys.nwb: 4 issues
+2026-12-23 14:15:20,757 [    INFO] [9/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-195433_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,158 [    INFO] [10/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-235131_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,219 [    INFO] [11/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-161455_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,389 [    INFO] [12/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-214225_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,562 [    INFO] [13/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell2_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,579 [    INFO] [14/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-191955_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,589 [    INFO] [15/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-142052-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:21,766 [    INFO] [16/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_desc-ms5-units_ecephys.nwb: 3 issues
+2026-12-23 14:15:22,625 [    INFO] [17/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-201701_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,109 [    INFO] [18/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-213423_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,134 [    INFO] [19/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-145422_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,154 [    INFO] [20/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-153915_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,357 [    INFO] [21/125] sub-paired-english/sub-paired-english_ses-paired-english-m26-190524-100859-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,405 [    INFO] [22/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-205038_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,495 [    INFO] [23/125] sub-paired-english/sub-paired-english_ses-paired-english-m113-191125-204935_ecephys.nwb: 4 issues
+2026-12-23 14:15:23,642 [    INFO] [24/125] sub-paired-english/sub-paired-english_ses-paired-english-m52-190731-145204-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:24,414 [    INFO] [25/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-222743_ecephys.nwb: 4 issues
+2026-12-23 14:15:24,713 [    INFO] [26/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-150831-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:24,948 [    INFO] [27/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-160026_ecephys.nwb: 4 issues
+2026-12-23 14:15:25,156 [    INFO] [28/125] sub-paired-english/sub-paired-english_ses-paired-english-m108-191125-171427_ecephys.nwb: 4 issues
+2026-12-23 14:15:25,279 [    INFO] [29/125] sub-paired-english/sub-paired-english_ses-paired-english-m139-200114-230220_ecephys.nwb: 4 issues
+2026-12-23 14:15:25,287 [    INFO] [30/125] sub-paired-english/sub-paired-english_ses-paired-english-m15-190315-152315-cell1_ecephys.nwb: 4 issues
+2026-12-23 14:15:25,527 [    INFO] [31/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c46_ecephys.nwb: 3 issues
+2026-12-23 14:15:25,544 [    INFO] [32/125] sub-paired-english/sub-paired-english_ses-paired-english-m57-191105-145205_ecephys.nwb: 4 issues
+2026-12-23 14:15:26,163 [    INFO] [33/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c26_ecephys.nwb: 3 issues
+2026-12-23 14:15:26,469 [    INFO] [34/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0B_ecephys.nwb: 3 issues
+2026-12-23 14:15:26,619 [    INFO] [35/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c42_ecephys.nwb: 3 issues
+2026-12-23 14:15:26,936 [    INFO] [36/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c19_ecephys.nwb: 3 issues
+2026-12-23 14:15:27,061 [    INFO] [37/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c27_ecephys.nwb: 3 issues
+2026-12-23 14:15:27,227 [    INFO] [38/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c16_ecephys.nwb: 3 issues
+2026-12-23 14:15:27,384 [    INFO] [39/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2014-11-25-Pair-3-0_ecephys.nwb: 3 issues
+2026-12-23 14:15:27,488 [    INFO] [40/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c21_ecephys.nwb: 3 issues
+2026-12-23 14:15:27,973 [    INFO] [41/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c14_ecephys.nwb: 3 issues
+2026-12-23 14:15:28,211 [    INFO] [42/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c45_ecephys.nwb: 3 issues
+2026-12-23 14:15:28,448 [    INFO] [43/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c44_ecephys.nwb: 3 issues
+2026-12-23 14:15:28,713 [    INFO] [44/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c28_ecephys.nwb: 3 issues
+2026-12-23 14:15:28,725 [    INFO] [45/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-c24_ecephys.nwb: 3 issues
+2026-12-23 14:15:28,898 [    INFO] [46/125] sub-paired-kampff/sub-paired-kampff_ses-paired-kampff-2015-09-03-Pair-9-0A_ecephys.nwb: 3 issues
+2026-12-23 14:15:29,144 [    INFO] [47/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:29,573 [    INFO] [48/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:29,726 [    INFO] [49/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-18-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:30,002 [    INFO] [50/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-17-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:30,295 [    INFO] [51/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-10-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:30,396 [    INFO] [52/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:30,708 [    INFO] [53/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:30,837 [    INFO] [54/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:31,049 [    INFO] [55/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-5-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:31,231 [    INFO] [56/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-531-2-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:31,483 [    INFO] [57/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:31,763 [    INFO] [58/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-1103-1-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,072 [    INFO] [59/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-915-8-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,185 [    INFO] [60/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-8_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,647 [    INFO] [61/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-2-3_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,659 [    INFO] [62/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-624-2-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,868 [    INFO] [63/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-419-1-7_ecephys.nwb: 4 issues
+2026-12-23 14:15:32,993 [    INFO] [64/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-513-1-1_ecephys.nwb: 4 issues
+2026-12-23 14:15:33,425 [    INFO] [65/125] sub-paired-boyden/sub-paired-boyden_ses-paired-boyden32c-509-1-2_ecephys.nwb: 4 issues
+2026-12-23 14:15:33,688 [    INFO] [66/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:34,194 [    INFO] [67/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:34,355 [    INFO] [68/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:34,558 [    INFO] [69/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:34,849 [    INFO] [70/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:35,069 [    INFO] [71/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:35,138 [    INFO] [72/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:35,323 [    INFO] [73/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:35,650 [    INFO] [74/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:36,082 [    INFO] [75/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:36,406 [    INFO] [76/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:36,560 [    INFO] [77/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:36,819 [    INFO] [78/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:36,904 [    INFO] [79/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:37,184 [    INFO] [80/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:37,302 [    INFO] [81/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:37,524 [    INFO] [82/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:38,026 [    INFO] [83/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:38,304 [    INFO] [84/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:38,654 [    INFO] [85/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:38,728 [    INFO] [86/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:38,799 [    INFO] [87/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:39,239 [    INFO] [88/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:39,357 [    INFO] [89/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:39,750 [    INFO] [90/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:40,270 [    INFO] [91/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:40,340 [    INFO] [92/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:40,837 [    INFO] [93/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:40,947 [    INFO] [94/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:41,176 [    INFO] [95/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:41,476 [    INFO] [96/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:41,529 [    INFO] [97/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:41,876 [    INFO] [98/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:42,362 [    INFO] [99/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:42,494 [    INFO] [100/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:42,760 [    INFO] [101/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:43,095 [    INFO] [102/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:43,132 [    INFO] [103/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:43,437 [    INFO] [104/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:43,477 [    INFO] [105/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:43,826 [    INFO] [106/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-16c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:44,205 [    INFO] [107/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:44,524 [    INFO] [108/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:44,805 [    INFO] [109/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:45,055 [    INFO] [110/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:45,148 [    INFO] [111/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:45,375 [    INFO] [112/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-1200s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:45,456 [    INFO] [113/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:45,667 [    INFO] [114/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-1200s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:46,218 [    INFO] [115/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-64c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:46,343 [    INFO] [116/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-siprobe-rec-32c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:46,610 [    INFO] [117/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-22_ecephys.nwb: 4 issues
+2026-12-23 14:15:46,972 [    INFO] [118/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,160 [    INFO] [119/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-16c-600s-32_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,370 [    INFO] [120/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,385 [    INFO] [121/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-64c-1200s-11_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,456 [    INFO] [122/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-31_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,864 [    INFO] [123/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-tetrode-rec-4c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:47,955 [    INFO] [124/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-drift-tetrode-rec-4c-600s-12_ecephys.nwb: 4 issues
+2026-12-23 14:15:48,406 [    INFO] [125/125] sub-hybrid-janelia/sub-hybrid-janelia_ses-hybrid-static-siprobe-rec-32c-600s-21_ecephys.nwb: 4 issues
+2026-12-23 14:15:49,360 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 610
+By severity:
+  ERROR: 127
+  WARNING: 358
+  INFO: 125
+By validator:
+  nwbinspector: 483
+  dandi: 127
+By standard:
+  N/A: 483
+  DANDI-LAYOUT: 127
+2026-12-23 14:15:49,360 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.15.08Z-3952.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-23 14:15:49,929 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.15.49Z-32192.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000618/000618/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000618/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-23T14:15:50+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000618 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000618 --output ./derivatives bash './code/run.sh' '.' '000618' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000618/draft/dandiset.yaml?versionId=BjEia80pe36nRMtCqSnrnA4sH2cGMFPe'
+Log files location: ./logs/duct_
+Wall Clock Time: 46.848 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 523.0 GB
+Memory Peak Percentage: 12.40%
+Memory Average Percentage: 9.20%
+CPU Peak Usage: 475.80%
+Average CPU Usage: 248.00%
+
